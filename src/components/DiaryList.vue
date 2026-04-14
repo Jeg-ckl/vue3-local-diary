@@ -71,6 +71,7 @@ const handleEdit = (diary) => {
 const handleDelete = (id) => {
   if (confirm('确定要删除这篇日记吗？')) {
     deleteDiary(id)
+    loadDiaries()
   }
 }
 
