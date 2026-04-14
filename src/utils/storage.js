@@ -73,6 +73,7 @@ export function deleteDiary(id) {
     const index = diaries.findIndex(d => d.id === id)
     if (index !== -1) {
         diaries.splice(index, 1)
+        saveAllDiaries(diaries)
     }
 }
 
