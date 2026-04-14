@@ -82,7 +82,7 @@ const autoSaveMessage = ref('')
 let autoSaveTimer = null
 
 const handleDateChange = (e) => {
-  diaryForm.value.date = e.target.valueAsDate
+  diaryForm.value.date = e.target.value
 }
 
 const handleInput = () => {

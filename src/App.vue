@@ -58,6 +58,8 @@ const currentDate = computed(() => {
 // 处理保存
 const handleSave = () => {
   editingDiary.value = null
+  // 刷新日记列表
+  diaryListRef.value?.refresh()
 }
 
 // 处理编辑
